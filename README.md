@@ -16,7 +16,7 @@ This repository tracks my hands-on practice with:
 
 ### Week 1: LLM Basics & Agents
 
-- [ ] Structured output (Zod + OpenAI API)
+- [x] Structured output (Zod + OpenAI API)
 - [ ] Tool calling (Vercel AI SDK)
 - [ ] Agent memory (conversation history)
 - [ ] AI Email Intelligence (n8n project converted to Node.js)
