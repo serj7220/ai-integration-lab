@@ -1,0 +1,33 @@
+{
+  "name": "ai-integration-lab",
+  "version": "1.0.0",
+  "description": "A personal lab for building and testing AI integration patterns, LLM agents, and production-ready workflows.",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier . --write",
+    "format:check": "prettier . --check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/serj7220/ai-integration-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/serj7220/ai-integration-lab/issues"
+  },
+  "homepage": "https://github.com/serj7220/ai-integration-lab#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "openai": "^7.71.0",
+    "prettier": "^3.10.2",
+    "zod": "^4.6.7"
+  }
+}
