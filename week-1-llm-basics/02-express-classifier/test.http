@@ -1,0 +1,31 @@
+### Spam
+POST http://localhost:3000/classify
+Content-Type: application/json
+
+{
+  "text": "CONGRATULATIONS! You won a $1000 Amazon gift card. Click here to claim your prize now!"
+}
+
+### Important
+POST http://localhost:3000/classify
+Content-Type: application/json
+
+{
+  "text": "Hi team, the client meeting is moved to tomorrow 9 AM. Please prepare the Q3 financial report and send it to me before EOD."
+}
+
+### Inquiry
+POST http://localhost:3000/classify
+Content-Type: application/json
+
+{
+  "text": "Hello, could you please clarify the pricing for the Enterprise plan? Do you offer annual discounts?"
+}
+
+### Invalid (empty text)
+POST http://localhost:3000/classify
+Content-Type: application/json
+
+{
+  "text": "   "
+}
