@@ -19,7 +19,7 @@ This repository tracks my hands-on practice with:
 - [x] Structured output (Zod + OpenAI API)
 - [x] Express email classifier route (spam/important/inquiry)
 - [x] Tool calling (Vercel AI SDK)
-- [ ] Agent memory (conversation history)
+- [x] Agent memory (conversation history)
 - [ ] AI Email Intelligence (n8n project converted to Node.js)
 
 ### Week 2: Webhooks, APIs & Security

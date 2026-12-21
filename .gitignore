@@ -162,3 +162,4 @@ Thumbs.db
 .idea/
 .vscode/*
 !.vscode/extensions.json
+week-1-llm-basics/04-agent-memory/data/
