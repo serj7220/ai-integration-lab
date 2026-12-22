@@ -1,5 +1,4 @@
 import { generateText } from 'ai';
-import { openai } from '@ai-sdk/openai';
 import type { ModelMessage } from 'ai';
 
 import { loadEnv } from '../../lib/env';
@@ -20,14 +19,12 @@ async function chat(userInput: string): Promise<string> {
   const userMessage: ModelMessage = { role: 'user', content: userInput };
 
   const result = await generateText({
-    model: 'openai/gpt-4o-mini', // или 'openai/gpt-4o-mini', если используешь AI Gateway
+    model: 'openai/gpt-4o-mini',
     instructions: SYSTEM_PROMPT,
     temperature: 0.3,
     messages: [...history, userMessage],
   });
 
-  // Сохраняем сообщение пользователя + все сообщения, сгенерированные моделью
-  // (включая промежуточные шаги и вызовы инструментов, если они появятся)
   const assistantMessages = result.steps.flatMap(
     (step) => step.response.messages as ModelMessage[],
   );
